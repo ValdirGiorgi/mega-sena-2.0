@@ -1,0 +1,5 @@
+.dart_tool/
+build/
+# O arquivo com as 50 milhões de combinações tem ~900 MB. Não vai pro GitHub, né?
+*.txt
+!test/**/*.txt
